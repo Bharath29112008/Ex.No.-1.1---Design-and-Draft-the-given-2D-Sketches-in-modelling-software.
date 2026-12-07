@@ -32,12 +32,14 @@ in the middle.
 the right of the center.
 
 <img width="759" height="400" alt="image" src="https://github.com/user-attachments/assets/397b21eb-fb34-41a8-8758-9d1de674416a" />
+
 8. At the top tip of the vertical line, draw two circles (32 mm and 20 mm diameters). 
 9. Similarly, at the bottom tip, draw two circles (20 mm and 10 mm diameters). 
 10. Draw another circle right at the origin with a 66 mm diameter.
+
 <img width="760" height="400" alt="image" src="https://github.com/user-attachments/assets/e3c9d21d-dfd3-4d98-b75d-577437e5964e" />
 
-11. On the left side, draw two more circles (20 mm and 14 mm). Position them 47 mm 
+12. On the left side, draw two more circles (20 mm and 14 mm). Position them 47 mm 
 out from the center and 26 mm down from the horizontal axis (you can use a short 26 
 mm vertical reference line to lock this height).
 
